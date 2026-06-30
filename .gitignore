@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+*.db
+models/*.pkl
+data/raw/*.csv
+data/processed/*.csv
